@@ -531,8 +531,11 @@ main { padding-top: var(--header-h); }
 .sync__copy { fill: var(--accent); transform-box: fill-box; transform-origin: 0 50%; }
 .sync__track { fill: none; stroke: var(--line-strong); stroke-width: 1.5; stroke-dasharray: 3 5; }
 .sync__packet { fill: var(--accent); transform-box: view-box; }
-/* The copied line travels from phone to laptop and lands there. */
-@keyframes packet { 0% { opacity: 0; transform: translateX(0); } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translateX(60px); } }
+/* The copied line flies from the phone through whoosh to the laptop. */
+@keyframes packet { 0% { opacity: 0; transform: translateX(0); } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translateX(72px); } }
+.sync__app { transform-box: fill-box; transform-origin: center; transition: transform var(--t-base) var(--ease); }
+@media (hover: hover) and (pointer: fine) { .card:hover .sync__app { transform: scale(1.06); } }
+.card__name img { width: auto; height: 1.75rem; }
 .card.is-in .sync__packet { animation: packet 600ms var(--ease) 300ms both; }
 .js .card:not(.is-in) .sync__copy { transform: scaleX(0); }
 .card.is-in .sync__copy { animation: grow-x var(--t-reveal) var(--ease) 800ms both; }
