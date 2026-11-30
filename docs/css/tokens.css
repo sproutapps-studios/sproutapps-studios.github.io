@@ -1,0 +1,91 @@
+/* sproutapps design system: every colour, size, space, radius and motion value lives here.
+   Rules: white page, 1px lines instead of shadows, no glass, no glow, no colour gradients
+   (the green gradient exists only inside the logo). Green text always uses --accent-ink. Animate transform and opacity only. */
+
+:root {
+  /* Colour: white page, brand green as the one accent */
+  --bg: #ffffff;
+  --surface: #f6f6f6;
+  --surface-2: #efefef;
+  --text: #0a0a0a;
+  --muted: #5f5f5f;               /* 6.4:1 on white, AA for body text */
+  --line: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.14);
+  --line-hover: rgba(0, 0, 0, 0.3);
+  --line-dash: rgba(0, 0, 0, 0.16);
+  --accent: #3fe07d;               /* brand green: buttons, markers, the logo */
+  --accent-hi: #7cf0a8;            /* hover */
+  --accent-ink: #0b7a3b;           /* green for text, ticks and focus on white (5.4:1) */
+  --line-accent: #3fe07d;
+  --on-accent: #0a0a0a;            /* 11.5:1 on the brand green */
+  --mark: rgba(63, 224, 125, 0.55);/* marker stroke under key words */
+  --dot: rgba(0, 0, 0, 0.06);      /* hero dot grid */
+  --spot: rgba(63, 224, 125, 0.07);/* pointer light inside cards */
+  --fill-soft: rgba(0, 0, 0, 0.1);
+  --key: #ffffff;
+  --key-floor: rgba(0, 0, 0, 0.14);
+  --scrollbar: #cfcfcf;
+  --logo-top: #3fe07d;             /* large sprout on white: the brand gradient, */
+  --logo-mid: #7cf0a8;             /* stopped before it fades into the page      */
+  --logo-base: #b4f5cf;
+
+  /* Type: Inter 400 / 500 / 600 */
+  --font: "Inter", "Inter Fallback", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --fs-xs: 0.8125rem;                                   /* 13 */
+  --fs-small: 0.875rem;                                 /* 14 */
+  --fs-body: 1rem;                                      /* 16 */
+  --fs-lead: 1.125rem;                                  /* 18 */
+  --fs-h3: 1.25rem;                                     /* 20 */
+  --fs-h3-lg: 1.5rem;                                   /* 24 */
+  --fs-lede: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);   /* 18 → 22 */
+  --fs-h2: clamp(2.25rem, 1.4rem + 2.6vw, 3.5rem);      /* 36 → 56 */
+  --fs-display: clamp(2.5rem, 1.5rem + 3.4vw, 4.25rem); /* 40 → 68 */
+  --fs-hero: clamp(2.75rem, 1.3rem + 5.4vw, 5.5rem);    /* 44 → 88 */
+  --track-tight: -0.03em;
+  --track-hero: -0.035em;
+  --track-h3: -0.02em;
+  --lh-tight: 1.04;
+  --lh-head: 1.1;
+  --lh-body: 1.6;
+
+  /* Space: 4 / 8 scale */
+  --s-1: 0.25rem;  /*   4 */
+  --s-2: 0.5rem;   /*   8 */
+  --s-3: 0.75rem;  /*  12 */
+  --s-4: 1rem;     /*  16 */
+  --s-5: 1.5rem;   /*  24 */
+  --s-6: 2rem;     /*  32 */
+  --s-7: 3rem;     /*  48 */
+  --s-8: 4rem;     /*  64 */
+  --s-9: 6rem;     /*  96 */
+  --s-10: 8rem;    /* 128 */
+
+  /* Layout */
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --container: 75rem;                       /* 1200 */
+  --section-y: clamp(5rem, 2.5rem + 7vw, 9rem);
+  --header-h: 4.5rem;
+  --tap: 2.75rem;                           /* 44px minimum target */
+
+  /* Shape */
+  --r-sm: 10px;
+  --r-md: 12px;
+  --r-lg: 14px;
+  --r-pill: 999px;
+
+  /* Motion: 150 to 600 ms, one curve */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-press: 150ms;
+  --t-fast: 200ms;
+  --t-base: 300ms;
+  --t-reveal: 400ms;
+  --t-slow: 600ms;
+  --rise: 12px;                             /* max reveal offset */
+  --lift: -3px;                             /* card hover */
+  --parallax: 20px;                         /* max screenshot travel */
+}
+
+/* Large and 4K screens: scale the whole system up a little. */
+@media (min-width: 1920px) { html { font-size: 112.5%; } }
+@media (min-width: 2560px) { html { font-size: 137.5%; } }
+@media (min-width: 3400px) { html { font-size: 175%; } }
